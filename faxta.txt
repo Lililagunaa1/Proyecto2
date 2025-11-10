@@ -1,0 +1,67 @@
+1. Ingreso al entorno Linux
+Comando:  wsl
+Descripción:
+Permite acceder al subsistema Linux dentro de Windows (WSL – Windows Subsystem for Linux).
+
+2. Visualización de archivos y carpetas
+Comando: ls
+Descripción:
+Muestra los archivos y carpetas disponibles en el directorio actual.
+3. Cambio de directorio
+Comando: cd LiliBio
+Descripción:
+Sirve para moverse entre carpetas dentro del sistema.
+
+4. Clonación del repositorio
+Comando: git clone https://github.com/Lililagunaa1/Proyecto-Lili
+Descripción:
+Descarga una copia del repositorio remoto desde GitHub hacia el equipo local.
+
+5. Acceso al repositorio clonado
+Comando: cd Proyecto-Lili
+Descripción:
+Permite ingresar dentro del repositorio descargado para trabajar con sus archivos.
+6. Creación de un archivo nuevo
+Comando: touch información.txt
+Descripción:
+Crea un archivo vacío llamado información.txt.
+puede llamarse como quieras pero al final poness .txt
+
+7. Edición del archivo
+Comando:  nano información.txt
+Descripción:
+Abre el archivo en el editor de texto “Nano”, desde donde se puede escribir o pegar contenido directamente en la terminal.
+Guardado manual:
+•	Ctrl + O → Guardar cambios
+•	Enter → Confirmar nombre del archivo
+•	Ctrl + X → Salir del editor
+8. Verificación del contenido
+Comando: cat información.txt
+Descripción:
+Permite visualizar el contenido del archivo directamente en la terminal para confirmar que los cambios se guardaron correctamente.
+9. Preparación de los cambios para Git
+Comando: git add información.txt
+Descripción:
+Agrega el archivo al área de preparación (staging area) de Git, dejándolo listo para ser confirmado.
+.
+10. Confirmación de los cambios
+Comando:
+git commit -m "Agregado archivo de información básica o cualquier nombre "
+Descripción:
+Crea un punto de guardado (commit) en el historial del repositorio, con un mensaje descriptivo del cambio realizado.  ( luego de esto pones git push origin main si sale error intentas desde el paso 12)
+.
+________________________________________
+11. Envío de los cambios a GitHub
+Comando:
+git push origin main            
+
+Subir PDB
+1-	Git touch  archivo.txt
+2-	ls
+3-	  cp    /mnt/c/Users/User/Documents/ nombre del documento  nombre del documento a donde le quieres mover 
+4-	Ls
+5-	Nano archivo.txt
+6-	git add  archivo.txt
+7-	git commit  -m “ agregado archivo.txt”
+8-	git push origin main
+
